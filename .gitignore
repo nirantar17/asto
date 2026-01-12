@@ -1,0 +1,38 @@
+# Common OS
+.DS_Store
+Thumbs.db
+
+# PHP / Composer
+/vendor/
+/composer.phar
+/composer.lock
+
+# Environment
+.env
+.env.local
+.env.*.php
+
+# Logs and runtime
+/logs/
+/tmp/
+/cache/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Node
+/node_modules/
+
+# PHPUnit
+/build/
+
+# History and backups
+/.history/
+*~
+*.swp
+
+# Ignore the local database file if any
+*.sqlite
